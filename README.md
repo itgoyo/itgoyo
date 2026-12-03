@@ -10,9 +10,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [Financial_Freedom](https://github.com/itgoyo/Financial_Freedom), [gmail-registration-guide](https://github.com/itgoyo/gmail-registration-guide), [VPS-Black-Friday](https://github.com/itgoyo/VPS-Black-Friday).
+- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [Financial_Freedom](https://github.com/itgoyo/Financial_Freedom), [gmail-registration-guide](https://github.com/itgoyo/gmail-registration-guide).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-02 (UTC).
+- Updated automatically on 2026-12-03 (UTC).
 <!--END_SECTION:now-building-->
 
 <p align="center">
