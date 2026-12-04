@@ -10,9 +10,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [Financial_Freedom](https://github.com/itgoyo/Financial_Freedom), [gmail-registration-guide](https://github.com/itgoyo/gmail-registration-guide).
+- Maintaining active projects: [itgoyo.github.io](https://github.com/itgoyo/itgoyo.github.io), [TelegramBot](https://github.com/itgoyo/TelegramBot), [TelegramGroup](https://github.com/itgoyo/TelegramGroup).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-03 (UTC).
+- Updated automatically on 2026-12-04 (UTC).
 <!--END_SECTION:now-building-->
 
 <p align="center">
