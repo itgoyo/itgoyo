@@ -10,9 +10,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [TelegramBot](https://github.com/itgoyo/TelegramBot), [TelegramSearchBot](https://github.com/itgoyo/TelegramSearchBot).
+- Maintaining active projects: [TelegramBot](https://github.com/itgoyo/TelegramBot), [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [TelegramSearchBot](https://github.com/itgoyo/TelegramSearchBot).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-15 (UTC).
+- Updated automatically on 2026-12-16 (UTC).
 <!--END_SECTION:now-building-->
 
 <p align="center">
