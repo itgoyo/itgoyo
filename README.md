@@ -10,9 +10,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [awesome-block-claude](https://github.com/itgoyo/awesome-block-claude), [telegram-money-making](https://github.com/itgoyo/telegram-money-making).
+- Maintaining active projects: [Awesome-ZLibrary](https://github.com/itgoyo/Awesome-ZLibrary), [chatgpt-plus-recharge-guide](https://github.com/itgoyo/chatgpt-plus-recharge-guide), [TelegramGroup](https://github.com/itgoyo/TelegramGroup).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-25 (UTC).
+- Updated automatically on 2026-12-26 (UTC).
 <!--END_SECTION:now-building-->
 
 <p align="center">
