@@ -10,9 +10,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [x-reply-root](https://github.com/itgoyo/x-reply-root), [Awesome-ZLibrary](https://github.com/itgoyo/Awesome-ZLibrary), [chatgpt-plus-recharge-guide](https://github.com/itgoyo/chatgpt-plus-recharge-guide).
+- Maintaining active projects: [zhanghaoxingqiu](https://github.com/itgoyo/zhanghaoxingqiu), [x-reply-root](https://github.com/itgoyo/x-reply-root), [Awesome-ZLibrary](https://github.com/itgoyo/Awesome-ZLibrary).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-28 (UTC).
+- Updated automatically on 2026-12-29 (UTC).
 <!--END_SECTION:now-building-->
 
 <p align="center">
