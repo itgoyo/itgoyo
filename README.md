@@ -16,14 +16,6 @@
   </a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">🛠️<br /><b>Build</b><br /><sub>Dev workflow tools &amp; automation</sub></td>
-    <td align="center" width="33%">✍️<br /><b>Write</b><br /><sub>Engineering, tools &amp; life</sub></td>
-    <td align="center" width="33%">🏠<br /><b>Homelab</b><br /><sub>Self-hosting &amp; hardware</sub></td>
-  </tr>
-</table>
-
 ## 🚀 Now Building
 
 <!--START_SECTION:now-building-->
