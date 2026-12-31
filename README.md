@@ -20,9 +20,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [zhanghaoxingqiu](https://github.com/itgoyo/zhanghaoxingqiu), [x-reply-root](https://github.com/itgoyo/x-reply-root), [Awesome-ZLibrary](https://github.com/itgoyo/Awesome-ZLibrary).
+- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [awesome-crypto](https://github.com/itgoyo/awesome-crypto), [itgoyo](https://github.com/itgoyo/itgoyo).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-30 (UTC).
+- Updated automatically on 2026-12-31 (UTC).
 <!--END_SECTION:now-building-->
 
 ## 📡 Live
