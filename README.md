@@ -20,9 +20,9 @@
 
 <!--START_SECTION:now-building-->
 - Shipping steady updates across open-source projects.
-- Maintaining active projects: [TelegramGroup](https://github.com/itgoyo/TelegramGroup), [awesome-crypto](https://github.com/itgoyo/awesome-crypto), [itgoyo](https://github.com/itgoyo/itgoyo).
+- Maintaining active projects: [itgoyo](https://github.com/itgoyo/itgoyo), [TelegramBot](https://github.com/itgoyo/TelegramBot), [TelegramGroup](https://github.com/itgoyo/TelegramGroup).
 - Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2026-12-31 (UTC).
+- Updated automatically on 2027-01-01 (UTC).
 <!--END_SECTION:now-building-->
 
 ## 📡 Live
